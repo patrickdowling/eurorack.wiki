@@ -16,4 +16,4 @@ Work in progress to separate this into it's own branch and get running.
 * Uses internal ADCs for all CV inputs and pots instead of TL074,AD8534,MCP3204 chain
 * Adds a switch and illuminated trigger switch
 
-More details [here](Plaits.md)
+More details [here](Plaits)
