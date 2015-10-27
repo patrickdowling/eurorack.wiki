@@ -1,0 +1,15 @@
+Placeholder for notes on things happening here...
+
+### F405 Braids Prototype 1
+* First prototype for Olimex H103 and H405 without pots/jacks onboard
+* Optional support for DAC8552 and MCP3208 (although untested)
+
+
+### F405 Braids Prototype 2, codename _Plaits_
+* H405 only
+* Based on original PCB with pots & jacks on-board
+* Uses internal ADCs for all CV inputs and pots instead of TL074,AD8534,MCP3204 chain
+* Adds a switch and illuminated trigger switch
+
+More details coming soon
+
