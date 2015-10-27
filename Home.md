@@ -1,5 +1,8 @@
 Placeholder for notes on things happening here...
 
+### Panels
+FPD files for panels in this [branch](https://github.com/patrickdowling/eurorack/tree/panels)
+
 ### F405 Braids Prototype 1
 * First prototype for Olimex H103 and H405 without pots/jacks onboard
 * Optional support for DAC8552 and MCP3208 (although untested)
