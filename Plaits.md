@@ -21,7 +21,14 @@ Schematics, PCB and code are in the [stm32h405_braids branch](https://github.com
 
 ## General Notes
 ### V/Oct and Pitch
-The V/oct input (in general pitch handling) works differently now since it is no longer analog. This can be compensated to some degree in hardware, but the gain in the opamp and mix with -10V reference is of course fixed. The values on the silkscreen should give a useable range of -1.5 - 5.5V.
+The V/oct input (in general pitch handling) works differently now since it is no longer analog. This can be compensated to some degree in hardware, but the gain in the opamp and mix with -10V reference is of course fixed. The values on the silkscreen should give a useable range of 0 - 10V.
+
+|R32 (ref)|R33 (CV)|R38 FB|CV Range|
+|---|---|---|---|
+|100K | 100K | 33K | 0 - 10V (silkscreen)|
+|180K | 100K | 47K | -1.5 - 5.5V|
+|125K | 100K | 33K | -2 - 8V|
+
 
 _TODO: values, alternatives, pic_
 
