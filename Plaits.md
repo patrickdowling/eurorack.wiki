@@ -27,7 +27,8 @@ The V/oct input (in general pitch handling) works differently now since it is no
 |---|---|---|---|
 |100K | 100K | 33K | 0 - 10V (silkscreen)|
 |180K | 100K | 47K | -1.5 - 5.5V|
-|125K | 100K | 33K | -2 - 8V|
+|124K | 100K | 33K | -2 - 8V (?)|
+|150K | 100K | 33K | -3.3 - 6.6V (?)|
 
 ![CV gain resistors](https://github.com/patrickdowling/eurorack/wiki/plaits_cv_gain.png)
 
