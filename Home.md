@@ -1,5 +1,8 @@
 Placeholder for notes on things happening here...
 
+### Braids 1.8 Presets
+Implements a basic preset load/save mechanism for Braids (v1.8); for more details, see [here](Braids-1.8-Presets)
+
 ### Panels
 FPD files for panels in this [branch](https://github.com/patrickdowling/eurorack/tree/panels). Since I'm building cheap knock-offs they are intentionally "flawed" in the names but the layout should fit.
 
