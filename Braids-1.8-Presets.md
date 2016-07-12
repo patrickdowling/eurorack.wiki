@@ -1,3 +1,5 @@
+Branch: [braids_presets](https://github.com/patrickdowling/eurorack/tree/braids_presets)
+
 What is it? A basic preset save/load mechanism with 10 slots. The normal save behaviour is unchanged, so there's kind of 11 slots.
 
 - It _should_ be compatible with v1.8 without corrupting anything or requiring-recalibration
