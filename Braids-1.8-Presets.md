@@ -27,7 +27,7 @@ Note: Loading a preset does not make it the new start-up state, you have to save
 
 ## Random Notes
 - Once a preset is loaded, any changes made will be lost if the module is powered off, so they have to be saved. They can be saved either to a preset slot, or made the startup state. The UI remembers the last use preset slot so that's at least a helper.
-- No, the preset slots can't currently be renamed; since all settings are stored though, you can enter a marquee text. There's 4 characters of space reserved however so it might be possible at some point.
+- The preset slots can't be renamed, but it's a UI restriction currently (there's space for a 4 character name). Since all settings are stored though, you can enter a marquee text to identify the preset.
 
 
 ## Implementation Notes
