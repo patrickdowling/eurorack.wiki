@@ -1,7 +1,7 @@
 Placeholder for notes on things happening here...
 
 ### Braids 1.8 Presets
-Implements a basic preset load/save mechanism for Braids (v1.8); for more details, see [here](Braids-1.8-Presets)
+Implements a basic preset load/save mechanism for Braids (v1.8); for more details, see [here](Braids-1.8-Storage-Slots)
 
 ### F405 Braids Prototype 1
 * First prototype for [Olimex H103](https://www.olimex.com/Products/ARM/ST/STM32-H103/) and [H405](https://www.olimex.com/Products/ARM/ST/STM32-H405/) without pots/jacks onboard.
