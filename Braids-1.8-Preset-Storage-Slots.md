@@ -12,24 +12,24 @@ Source code lives in this branch: [braids_presets](https://github.com/patrickdow
 After installation, the version number shows up as `p180`.
 
 ## SAVE
-Entering the menu by pressing the encoder, the `WAVE` entry has been replaced by the obvious `SAVE` (pioneered by Tim for Bees-in-the-Trees). Pressing the encoder saves the current settings normally, i.e. makes it the startup state. A long-press however brings up the list of storage slots `> 01` through `> 10`. Choose one and press the encoder to save the current setup to the selected slot, but without changing the startup state. Long-pressing saves to the selected slot _and_ the startup state. Choose `EXIT` to abort without saving.
+Entering the menu by pressing the encoder, the `WAVE` entry has been replaced by the obvious `SAVE` (pioneered by Tim for Bees-in-the-Trees). Pressing the encoder saves the current settings normally, i.e. makes them the startup state. A long-press however brings up the list of storage slots `> 01` through `> 10`. Choose one and press the encoder to save all current settings to the selected slot, but without changing the startup state. Long-pressing saves to the selected slot _and_ the startup state. Choose `EXIT` to abort without saving.
 
-Note that the entire current setup is saved, including calibration data (which becomes important during loading).
+Note that all entire current settings are saved, including calibration data (which becomes important during loading).
 
 ## LOAD
 There's a new menu entry called `LOAD`. Press the encoder to see a list of slots to load from:
 - `< 01` to `< 10` are the user slots
 - `DFLT` contains the default settings that a freshly baked Braids comes with
-- `SAVD` loads with default startup state (useful to recover the last state in case of editing mishaps)
+- `SAVD` loads the startup state (useful to recover the last state in case of editing mishaps)
 - `EXIT` exits without loading anything. 
 
-The storage slots are initially filled with the default Braids settings (`CSAW` etc.)
+All storage slots are initially filled with the default Braids settings (`CSAW` etc.)
 
 Now the interesting part:
-- Pressing the encoder loads the settings from the selected slot, but preserves the current calibration settings (even if you choose `DFLT`)
+- Pressing the encoder loads the settings from the selected slot, but preserves the current calibration settings (even if you choose `DFLT`!)
 - Long-pressing the encoder loads the settings and **overwrites** the current calibration with the saved settings (or the default calibration values if you chose `DFLT`).
 
-Note: Loading from a slot does not make it the new start-up state, you have to save this again explicitly.
+Note: Loading from a slot does not make it the new startup state, you have to save this again explicitly.
 
 
 ## Random Notes
@@ -39,14 +39,13 @@ Note: Loading from a slot does not make it the new start-up state, you have to s
 
 ## Implementation Notes
 
-- Doesn't try to optimize space use much, simply stores a struct containing 10 slots with the entire Braids settings. It's probably possible to compact the storage (e.g. by not saving the marquee text) but meh, Good Enough (tm)
-- Since keeping this in RAM would require and additional ~1K of memory (10x 96 bytes), the presets are instead kept only in flash and accessed via a const pointer
-- This means the nice Save/Load mechanism provided by `stmlib/system/page_storage.h` weren't immediately useable. A similar mechanism (`braids/preset_storage.h`) was implemented that uses 4x1K flash pages in a round-robin manner to provide some minimal wear-levelling. The data is also magic-numbered and checksummed.
+- Doesn't try to optimize space use much, simply stores a struct containing 10 slots with the entire `braids::SettingsData` struct. It's probably possible to compact the storage (e.g. by not saving the marquee text) to get more slots, but meh, Good Enough (tm)
+- Since keeping this additional data in RAM would require ~1K of memory (10x 96 bytes), the presets are instead kept only in flash and accessed via a const pointer
+- This means the nice Save/Load mechanism provided by `stmlib/system/page_storage.h` wasn't immediately useable. A similar mechanism (`braids/preset_storage.h`) was implemented that uses 4x1K flash pages in a round-robin manner to provide some minimal wear-levelling. The data is also magic-numbered and checksummed.
 - After loading a preset, it's checked for validity and if in doubt, falls back on the default values
-- The 4K of presets are located before the normal settings in flash; this should be OK since the v1.8 executable with the new stuff comes in at ~100K. There's 112K available for the application and 100K + 4K (presets) + 4K (settings) < 112K
-- At least 2 pages are required since it has to copy the data when saving
+- At least 2 pages in flash are required since it has to copy the data when saving
 
-Flash layout:
+The 4K of presets are located before the normal settings in flash; this should be OK since the v1.8 executable with the new stuff comes in at ~100K. There's 112K available for the application and 100K + 4K (presets) + 4K (settings) < 112K (see below). This is the flash memory layout:
 
 | Address | Length | Content |
 | --- | --- | --- |
