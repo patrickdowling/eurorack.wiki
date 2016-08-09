@@ -4,9 +4,11 @@ What is it? A basic save/load mechanism with 10 slots. The normal save behaviour
 - The .WAV file can be installed as a regular firmware update using the procedure outlined in [the manual.](http://mutable-instruments.net/modules/braids/manual)
 - But there's still a risk of boo-boos and it's possible to overwrite the calibration, so you're installing at your own risk. If the module does get bricked, you'll need a JTAG or serial adapter.
 
+Current release: [here](https://github.com/patrickdowling/eurorack/releases/tag/braids_presets_p180)
+
 Source code lives in this branch: [braids_presets](https://github.com/patrickdowling/eurorack/tree/braids_presets)
 
-Latest .WAV file available [here](...)
+Latest .WAV file available [here](https://github.com/patrickdowling/eurorack/releases/download/braids_presets_p180/braids_p180.wav.zip)
 
 After installation, the version number shows up as `p180`.
 
