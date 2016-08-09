@@ -1,4 +1,4 @@
-What is it? A basic save/load mechanism with 10 slots. The normal save behaviour is unchanged, so there's kind of 11 slots.
+What is it? A basic save/load mechanism with 10 slots that can be used to store the module settings. The normal save behaviour is unchanged, so there's kind of 11 slots.
 
 - It _should_ be compatible with v1.8 without corrupting anything or requiring-recalibration
 - The .WAV file can be installed as a regular firmware update using the procedure outlined in [the manual.](http://mutable-instruments.net/modules/braids/manual)
