@@ -1,11 +1,14 @@
-Branch: [braids_presets](https://github.com/patrickdowling/eurorack/tree/braids_presets)
-
 What is it? A basic save/load mechanism with 10 slots. The normal save behaviour is unchanged, so there's kind of 11 slots.
 
 - It _should_ be compatible with v1.8 without corrupting anything or requiring-recalibration
 - The .WAV file can be installed as a regular firmware update using the procedure outlined in [the manual.](http://mutable-instruments.net/modules/braids/manual)
-- But there's still a risk of boo-boos and it's possible to overwrite the calibration, so install at your own risk. If the module does get bricked, you'll need a JTAG or serial adapter.
+- But there's still a risk of boo-boos and it's possible to overwrite the calibration, so you're installing at your own risk. If the module does get bricked, you'll need a JTAG or serial adapter.
 
+Source code lives in this branch: [braids_presets](https://github.com/patrickdowling/eurorack/tree/braids_presets)
+
+Latest .WAV file available [here](...)
+
+After installation, the version number shows up as `p180`.
 
 ## SAVE
 Entering the menu by pressing the encoder, the `WAVE` entry has been replaced by the obvious `SAVE` (pioneered by Tim for Bees-in-the-Trees). Pressing the encoder saves the current settings normally, i.e. makes it the startup state. A long-press however brings up the list of storage slots `> 01` through `> 10`. Choose one and press the encoder to save the current setup to the selected slot, but without changing the startup state. Long-pressing saves to the selected slot _and_ the startup state. Choose `EXIT` to abort without saving.
