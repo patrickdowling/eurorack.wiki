@@ -52,4 +52,4 @@ The 4K of presets are located before the normal settings in flash; this should b
 | 0x08000000| 16k | bootloader |
 | 0x08004000| 112k | application: `make -f braids/makefile size` => 101148 = 98k |
 | 0x08020000 - 4x1024| 4k | `Storage<0x8020000, 4>` for settings (0x20000 = 128k) |
-| 0x08020000 - 4x1024 - 4x1024 | 4k | `PresetStorage::FLASH_STORAGE_BASE` |
+| 0x08020000 - 4x1024 - 4x1024 | 4k | 4 pages for presets, based at `PresetStorage::FLASH_STORAGE_BASE` |
