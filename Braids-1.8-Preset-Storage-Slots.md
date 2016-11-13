@@ -45,11 +45,13 @@ Note: Loading from a slot does not make it the new startup state, you have to sa
 - After loading a preset, it's checked for validity and if in doubt, falls back on the default values
 - At least 2 pages in flash are required since it has to copy the data when saving
 
-The 4K of presets are located before the normal settings in flash; this should be OK since the v1.8 executable with the new stuff comes in at ~100K. There's 112K available for the application and 100K + 4K (presets) + 4K (settings) < 112K (see below). This is the flash memory layout:
+The 4K of presets were initially located before the normal settings in flash, which is OK since the v1.8 executable with the new stuff comes in at ~100K. There's 112K available for the application and 100K + 4K (presets) + 4K (settings) < 112K (see below). This wasn't possible for Bees-in-the-Trees, so the presets have now been moved to the end of the bootloader flash area on both (since that's only using ~8K out of 16K available).
+
+This is the flash memory layout:
 
 | Address | Length | Content |
 | --- | --- | --- |
-| 0x08000000| 16k | bootloader |
+| 0x08000000| 16k | bootloader start |
+| 0x08003000 = 0x08004000 - 4x1024 | 4k | 4 pages for presets, based at `PresetStorage::FLASH_STORAGE_BASE` |
 | 0x08004000| 112k | application: `make -f braids/makefile size` => 101148 = 98k |
 | 0x0801F000 = 0x08020000 - 4x1024| 4k | `Storage<0x8020000, 4>` for settings (0x20000 = 128k) |
-| 0x0801E000 = 0x08020000 - 4x1024 - 4x1024 | 4k | 4 pages for presets, based at `PresetStorage::FLASH_STORAGE_BASE` |
