@@ -3,6 +3,7 @@ What is it? A basic save/load mechanism with 10 slots that can be used to store 
 - It _should_ be compatible with v1.8 without corrupting anything or requiring-recalibration
 - The .WAV file can be installed as a regular firmware update using the procedure outlined in [the manual.](http://mutable-instruments.net/modules/braids/manual)
 - But there's still a risk of boo-boos and it's possible to overwrite the calibration, so you're installing at your own risk. If the module does get bricked, you'll need a JTAG or serial adapter.
+- The wear levelling of the preset data isn't as high as the normal state, so it will wear out the flash write cycles quicker.
 
 Latest .WAV file available [here](https://github.com/patrickdowling/eurorack/releases/download/braids_presets_p180/braids_p180.wav.zip)
 
