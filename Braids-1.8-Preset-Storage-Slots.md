@@ -56,3 +56,6 @@ This is the flash memory layout:
 | 0x08003000 = 0x08004000 - 4x1024 | 4k | 4 pages for presets, based at `PresetStorage::FLASH_STORAGE_BASE` |
 | 0x08004000| 112k | application: `make -f braids/makefile size` => 101148 = 98k |
 | 0x0801F000 = 0x08020000 - 4x1024| 4k | `Storage<0x8020000, 4>` for settings (0x20000 = 128k) |
+
+## TODO
+- Think about using fewer (4) slots and keeping two per page? That would halve the number of page erases.
