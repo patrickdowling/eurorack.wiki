@@ -5,7 +5,9 @@ What is it? A basic save/load mechanism with 10 slots that can be used to store 
 - But there's still a risk of boo-boos and it's possible to overwrite the calibration, so you're installing at your own risk. If the module does get bricked, you'll need a JTAG or serial adapter.
 - The wear levelling of the preset data isn't as high as the normal state, so it will wear out the flash write cycles quicker.
 
-Latest .WAV file available [here](https://github.com/patrickdowling/eurorack/releases/download/braids_presets_p180/braids_p180.wav.zip)
+Latest .WAV file available on the [releases page](https://github.com/patrickdowling/eurorack/releases)
+[pre-release p1.80](
+https://github.com/patrickdowling/eurorack/releases/download/braids_presets_p180/braids_presets_p180.wav.zip)
 
 Source code lives in this branch: [braids_presets](https://github.com/patrickdowling/eurorack/tree/braids_presets)
 
