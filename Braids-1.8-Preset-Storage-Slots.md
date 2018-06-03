@@ -1,8 +1,9 @@
 What is it? A basic save/load mechanism with 10 slots that can be used to store the module settings. The normal save behaviour is unchanged, so there's kind of 11 slots.
 
-- It _should_ be compatible with v1.8 without corrupting anything or requiring re-calibration
+- It _should_ be compatible with v1.8 without corrupting anything, but requires re-calibration
 - The .WAV file can be installed as a regular firmware update using the procedure outlined in [the manual.](http://mutable-instruments.net/modules/braids/manual)
-- But there's still a risk of boo-boos and it's possible to overwrite the calibration, so you're installing at your own risk. If the module does get bricked, you'll need a JTAG or serial adapter.
+- But there's still a risk of boo-boos and it's possible to overwrite the calibration, so you're installing **at your own risk**. If the module does get bricked, you'll need a JTAG or serial adapter to recover.
+- If you want to revert back to stock firmware, ensure it's version 1.7 or higher, otherwise it will crash on startup.
 - The wear levelling of the preset data isn't as high as the normal state, so it will wear out the flash write cycles quicker.
 
 Latest .WAV file available on the [releases page](https://github.com/patrickdowling/eurorack/releases)
